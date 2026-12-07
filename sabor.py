@@ -56,7 +56,7 @@ def cadastrar_restaurante():
 def listar_restaurantes():
     '''lista restaurantes'''
     exibir_subitulo('listar restaurantes\n')
-    print(f'{'nome restaurante'.ljust(20)} | {'categoria'.ljust(20)} | {'status'.ljust(20)}')
+    print(f'{'nome restaurante'.ljust(22)} | {'categoria'.ljust(20)} | {'status'.ljust(20)}')
     for restaurante in restaurantes:
         nome_restaurante = restaurante['nome']
         categoria = restaurante['categoria']
