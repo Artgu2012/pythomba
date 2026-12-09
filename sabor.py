@@ -61,7 +61,7 @@ def listar_restaurantes():
         nome_restaurante = restaurante['nome']
         categoria = restaurante['categoria']
         ativo = 'ativado' if restaurante ['ativo'] == 'True' else 'desativado'
-        print(f'- {nome_restaura  nte.ljust(26)} | {categoria.ljust(20)} | {ativo.ljust(20)}')
+        print(f'- {nome_restaura  nte.ljust(20)} | {categoria.ljust(20)} | {ativo.ljust(20)}')
     voltar_ao_menu()
 
 def alterar_status():
