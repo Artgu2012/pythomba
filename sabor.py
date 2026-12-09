@@ -9,9 +9,7 @@ def finalizar_app():
      print('obrigado por usar nosso app\n')
      input('pressione qualquer tecla pra sair')
 
-def nome__app():
-  print ("""🅢🅐🅑🅞🅡 🅔🅧🅟🅡🅔🅢🅢
-  """)
+
 
 def menu__opcoes():
   print ('1, cadastrar restaurante')
